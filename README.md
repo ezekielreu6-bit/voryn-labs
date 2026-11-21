@@ -14,7 +14,6 @@ This repository is the company directory. It does not run the products. Each pro
 | --- | --- | --- |
 | Profyl | One public professional page | [getprofyl.cv](https://getprofyl.cv) |
 | FORX | A form endpoint, no SDK | [forx.voryn.xyz](https://forx.voryn.xyz) |
-| vendX | A shop for digital products | [vendx.voryn.xyz](https://vendx.voryn.xyz) |
 
 ## Profyl
 
@@ -74,35 +73,12 @@ Every submission keeps a consistent shape, a timestamp, and a request id, so it 
 
 Code: [ezekielreu6-bit/forx](https://github.com/ezekielreu6-bit/forx) (private)
 
-## vendX
-
-A digital storefront for independent creators.
-
-[vendx.voryn.xyz](https://vendx.voryn.xyz)
-
-vendX gives a creator the storefront, payments, delivery, and numbers to sell digital products without stitching five tools together. A store lives at `vendx.voryn.xyz/yourname`.
-
-### What a sale includes
-
-- A shareable shop for the products you make.
-- Checkout in USD and Naira through Bachs.
-- A secure, time-limited download link after a completed payment.
-- A dashboard for sales, the platform fee, and creator earnings.
-
-### Price
-
-There is no monthly subscription. vendX takes 5% of a completed sale, so the creator keeps 95%. Payment-provider charges, refunds, and taxes are separate and depend on the account and the transaction.
-
-A ₦100,000 sale is a ₦5,000 vendX fee and ₦95,000 in creator earnings, before those separate charges.
-
-Code: [ezekielreu6-bit/vend-x](https://github.com/ezekielreu6-bit/vend-x) (private)
-
 ## How they fit
 
-Use Profyl when the goal is a public identity page. Use FORX when a site already exists and only needs a form endpoint. Use vendX when the thing being shared is a digital product for sale.
+Use Profyl when the goal is a public identity page. Use FORX when a site already exists and only needs a form endpoint.
 
-A Profyl page can link to a vendX store. A FORX endpoint can receive a contact form from a site that is not built on either of the other two.
+A FORX endpoint can receive a contact form from a site that is not built on Profyl.
 
 ## What this repo is not
 
-This repo is not the source for Profyl, FORX, or vendX. Product code stays in those private repositories. Issues about a product belong on that product, not here.
+This repo is not the source for Profyl or FORX. Product code stays in those private repositories. Issues about a product belong on that product, not here.
