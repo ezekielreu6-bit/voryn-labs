@@ -14,6 +14,7 @@ This repository is the company directory. It does not run the products. Each pro
 | --- | --- | --- |
 | Profyl | One public professional page | [getprofyl.cv](https://getprofyl.cv) |
 | FORX | A form endpoint, no SDK | [forx.voryn.xyz](https://forx.voryn.xyz) |
+| Saywetin | Anonymous messages via a personal link | [sw.voryn.xyz](https://sw.voryn.xyz) |
 
 ## Profyl
 
@@ -73,12 +74,39 @@ Every submission keeps a consistent shape, a timestamp, and a request id, so it 
 
 Code: [ezekielreu6-bit/forx](https://github.com/ezekielreu6-bit/forx) (private)
 
+## Saywetin
+
+Honest messages. No names attached.
+
+[sw.voryn.xyz](https://sw.voryn.xyz)
+
+Saywetin is a mobile-first anonymous messaging tool. Create a personal link, share it, and receive honest notes in a private inbox. No sender account is required. Friends leave a message without signing up or attaching a profile.
+
+Messages stay in your inbox. You decide what to read, remove, or turn into an image for WhatsApp Status or X.
+
+### How it works
+
+1. Create your link at sw.voryn.xyz.
+2. Share the link.
+3. Messages arrive in your private inbox.
+4. Download any message as an image and share it.
+
+### What you get
+
+- A public page at your personal link.
+- Private inbox you control.
+- Image export for sharing.
+- Optional Pro themes and headline customization.
+- Free to start. Link is ready in minutes.
+
+Code: [ezekielreu6-bit/saywetin](https://github.com/ezekielreu6-bit/saywetin) (private)
+
 ## How they fit
 
-Use Profyl when the goal is a public identity page. Use FORX when a site already exists and only needs a form endpoint.
+Use Profyl when the goal is a public identity page. Use FORX when a site already exists and only needs a form endpoint. Use Saywetin when you want honest, anonymous feedback without names attached.
 
 A FORX endpoint can receive a contact form from a site that is not built on Profyl.
 
 ## What this repo is not
 
-This repo is not the source for Profyl or FORX. Product code stays in those private repositories. Issues about a product belong on that product, not here.
+This repo is not the source for Profyl, FORX, or Saywetin. Product code stays in those private repositories. Issues about a product belong on that product, not here.
